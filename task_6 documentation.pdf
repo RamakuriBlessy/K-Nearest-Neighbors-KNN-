@@ -1,0 +1,127 @@
+# Task 6: K-Nearest Neighbors (KNN) Using Iris Dataset
+
+## 1. Introduction
+
+K-Nearest Neighbors (KNN) is a supervised machine learning algorithm used for classification and regression. It works by finding the nearest data points and assigning the most common class.
+
+---
+
+## 2. Objective
+
+To implement KNN algorithm on the Iris dataset and evaluate its performance using accuracy metrics.
+
+---
+
+## 3. Dataset Description
+
+The Iris dataset contains 150 samples of iris flowers with the following features:
+
+* Sepal Length
+* Sepal Width
+* Petal Length
+* Petal Width
+
+Target variable:
+
+* Species (Setosa, Versicolor, Virginica)
+
+---
+
+## 4. Tools Used
+
+* Python
+* Scikit-learn
+* Pandas
+* NumPy
+
+---
+
+## 5. Methodology
+
+### Step 1: Import Libraries
+
+Import necessary Python libraries.
+
+### Step 2: Load Dataset
+
+Load dataset using Scikit-learn or CSV file.
+
+### Step 3: Data Splitting
+
+Split dataset into training (80%) and testing (20%).
+
+### Step 4: Choosing K Value
+
+Select an appropriate K value (commonly 3, 5, or 7).
+
+### Step 5: Model Training
+
+Train the KNN model using training data.
+
+### Step 6: Prediction
+
+Predict output for test data.
+
+### Step 7: Evaluation
+
+Evaluate using:
+
+* Accuracy Score
+* Confusion Matrix
+* Classification Report
+
+---
+
+## 6. Results
+
+The KNN model achieved high accuracy (around 95–97%) on the Iris dataset, indicating good classification performance.
+
+---
+
+## 7. Advantages of KNN
+
+* Simple and easy to understand
+* No training phase required
+* Works well with small datasets
+
+---
+
+## 8. Disadvantages of KNN
+
+* Slow for large datasets
+* Sensitive to noise
+* Requires feature scaling
+
+---
+
+## 9. Conclusion
+
+KNN is an effective algorithm for classification tasks. In this project, it successfully classified iris species with high accuracy.
+
+---
+
+## 10. Interview Questions
+
+### Q1: What is KNN?
+
+KNN is a non-parametric algorithm that classifies data based on nearest neighbors.
+
+### Q2: How is distance calculated?
+
+Common methods:
+
+* Euclidean Distance
+* Manhattan Distance
+
+### Q3: How to choose K?
+
+* Use cross-validation
+* Avoid very small or very large values
+
+---
+
+## 11. Final Outcome
+
+* Built a working KNN model
+* Understood distance-based learning
+* Learned model evaluation techniques
